@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechStore</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🛒 TechStore</div>
+
+      <div class="search-box">
+        <input class="search-input" type="text" placeholder="Search products..." id="search-input"/>
+        <span class="search-icon">🔍</span>
+      </div>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-btn">
+          🛒 Cart
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>🎉 Tech Sale - Up to 50% Off!</h1>
+    <p>Limited time offer on laptops, phones, and accessories</p>
+  </section>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- FILTERS -->
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">All Products</button>
+      <button class="filter-btn" data-category="Laptops">💻 Laptops</button>
+      <button class="filter-btn" data-category="Phones">📱 Phones</button>
+      <button class="filter-btn" data-category="Headphones">🎧 Headphones</button>
+      <button class="filter-btn" data-category="Watches">⌚ Watches</button>
+      <button class="filter-btn" data-category="Cameras">📷 Cameras</button>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="products-grid" id="products-grid"></div>
+
+  </main>
+
+  <!-- CART MODAL -->
+  <div class="cart-modal" id="cart-modal">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <div class="cart-title">Shopping Cart</div>
+        <button class="close-cart" id="close-cart">✕</button>
+      </div>
+
+      <div class="cart-items" id="cart-items"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <div class="total-label">Total</div>
+          <div class="total-amount" id="total-amount">$0</div>
+        </div>
+        <button class="checkout-btn" id="checkout-btn">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
